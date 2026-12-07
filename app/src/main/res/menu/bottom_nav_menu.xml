@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_vec_radar"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_chat"
+        android:icon="@drawable/ic_vec_chat"
+        android:title="Chat" />
+    <item
+        android:id="@+id/nav_camera"
+        android:icon="@drawable/ic_vec_camera"
+        android:title="Camera" />
+    <item
+        android:id="@+id/nav_viewer"
+        android:icon="@drawable/ic_vec_viewer"
+        android:title="Viewer" />
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/ic_vec_settings"
+        android:title="Settings" />
+</menu>

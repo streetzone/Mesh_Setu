@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.MeshSetu" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_default</item>
+        <item name="colorPrimaryVariant">@color/bg_default</item>
+        <item name="colorSecondary">@color/accent_default</item>
+        <item name="android:windowBackground">@color/bg_default</item>
+        <item name="android:statusBarColor">@color/bg_default</item>
+        <item name="android:navigationBarColor">@color/surface_default</item>
+    </style>
+</resources>

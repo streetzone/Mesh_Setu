@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:id="@+id/hudHostTop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:background="#CC070B12"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/txtRecIndicator"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LIVE CAM HOST"
+                android:textColor="#34D399"
+                android:textStyle="bold"
+                android:textSize="13sp" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/txtPairingCode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="#2210B981"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="5dp"
+                android:text="PAIR CODE: 482910"
+                android:textColor="#38BDF8"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btnExitHost"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:backgroundTint="#EF4444"
+                android:text="Exit"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtHostStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Share Pair Code once with Viewer phone to link permanently"
+            android:textColor="#CBD5E1"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="#CC070B12"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="14dp">
+
+        <Button
+            android:id="@+id/btnHostRecord"
+            android:layout_width="wrap_content"
+            android:layout_height="46dp"
+            android:backgroundTint="#DC2626"
+            android:text="Record HD"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginEnd="6dp" />
+
+        <Button
+            android:id="@+id/btnHostMotion"
+            android:layout_width="wrap_content"
+            android:layout_height="46dp"
+            android:backgroundTint="#1E293B"
+            android:text="Motion: ON"
+            android:textColor="#34D399"
+            android:layout_marginEnd="6dp" />
+
+        <ImageButton
+            android:id="@+id/btnHostTorch"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:background="#1E293B"
+            android:src="@drawable/ic_vec_flash"
+            android:layout_marginEnd="6dp"
+            android:contentDescription="Torch" />
+
+        <ImageButton
+            android:id="@+id/btnBlackoutMode"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:background="#1E293B"
+            android:src="@drawable/ic_vec_blackout"
+            android:contentDescription="OLED Power Saver Blackout" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/overlayBlackout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000000"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="POWER-SAVER BLACKOUT ACTIVE
+Camera streaming in background.
+Double-tap screen to wake."
+            android:textColor="#334155"
+            android:textSize="13sp" />
+    </FrameLayout>
+
+</FrameLayout>

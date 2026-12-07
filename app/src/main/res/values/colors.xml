@@ -1,0 +1,7 @@
+<resources>
+    <color name="bg_default">#070B12</color>
+    <color name="surface_default">#111827</color>
+    <color name="accent_default">#10B981</color>
+    <color name="text_light">#F8FAFC</color>
+    <color name="text_muted">#94A3B8</color>
+</resources>

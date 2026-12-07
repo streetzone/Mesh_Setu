@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootChat"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/headerChat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="14dp">
+
+        <ImageButton
+            android:id="@+id/btnBackChat"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_vec_back"
+            android:contentDescription="Back" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="8dp">
+
+            <TextView
+                android:id="@+id/txtChatTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MeshSetu Relay Chat"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtPeers"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Searching for nearby nodes…"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnShareGps"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_vec_gps"
+            android:contentDescription="Share Offline GPS" />
+
+        <ImageButton
+            android:id="@+id/btnChatSos"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_marginStart="4dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_vec_sos"
+            android:contentDescription="SOS" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerMessages"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp"
+        android:clipToPadding="false" />
+
+    <!-- Live Voice Recording Indicator Banner -->
+    <LinearLayout
+        android:id="@+id/bannerVoiceRecording"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#991B1B"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingVertical="8dp"
+        android:paddingHorizontal="14dp"
+        android:visibility="gone">
+
+        <View
+            android:id="@+id/dotRecPulse"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:background="#FCA5A5"
+            android:layout_marginEnd="8dp" />
+
+        <TextView
+            android:id="@+id/txtVoiceRecTimer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RECORDING VOICE NOTE 00:00 — Release mic to send"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/inputBarChat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="10dp">
+
+        <ImageButton
+            android:id="@+id/btnAttach"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_vec_attach"
+            android:contentDescription="Attach" />
+
+        <ImageButton
+            android:id="@+id/btnVoiceNote"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_vec_mic"
+            android:contentDescription="Voice Note" />
+
+        <EditText
+            android:id="@+id/editMessage"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="6dp"
+            android:hint="Type offline message…"
+            android:paddingHorizontal="14dp"
+            android:textSize="14sp" />
+
+        <ImageButton
+            android:id="@+id/btnSend"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:src="@drawable/ic_vec_send"
+            android:contentDescription="Send" />
+    </LinearLayout>
+</LinearLayout>
